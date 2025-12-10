@@ -16,14 +16,14 @@ A Microsoft Word Add-in (`.dotm`) that extends standard Mail Merge functionality
 
 ## Installation
 
-1.  Download the `MailMergePlus.dotm` file from this repository.
+1.  Download the `Sunil Mail Merger.dotm` file from this repository.
 2.  Close Microsoft Word.
-3.  Open File Explorer and paste the following path into the address bar:
+3.  Open File Explorer and paste the following path into the address bar (you can press Ctrl + L):
     ```text
     %appdata%\Microsoft\Word\STARTUP
     ```
-4.  Copy the `.dotm` file into this folder.
-5.  **Unblock the file:** Right-click the file > **Properties** > Check **Unblock** (at the bottom) > **Apply**.
+4.  Copy the `.dotm` file into this folder. And you are done.
+5.  [Optional] **Unblock the file:** Right-click the file > **Properties** > Check **Unblock** (at the bottom) > **Apply**.
 6.  Open Word. You will see a new tab named **Sunil Mail Merger**.
 
 ## Data Preparation (Excel)
