@@ -10,7 +10,8 @@ A Microsoft Word Add-in (`.dotm`) that extends standard Mail Merge functionality
 *   **Native UI:** Integrated directly into the Word Ribbon under a custom tab.
 
 ## Prerequisites
-*   Microsoft Word & Outlook (Windows only).
+*   Microsoft Word & Outlook (Windows only). 
+> Note that mails won't work on new Outlook. You need to use the classic Outlook.
 *   Excel file containing your data.
 *   **Important:** Attachments must be on a local drive (e.g., `C:\`, `D:\`), not cloud URLs.
 
